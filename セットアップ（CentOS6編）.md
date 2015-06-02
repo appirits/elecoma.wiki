@@ -21,6 +21,8 @@ root ユーザーとしてマシンにログインした後、下記手順に従
 # yum -y install openssl-devel
 # yum -y install ncurses-devel
 # yum -y install readline-devel
+# yum -y install libffi-devel
+# yum -y install sqlite-devel
 ```
 
 #### ユーザーの追加
@@ -35,7 +37,7 @@ root ユーザーとしてマシンにログインした後、下記手順に従
 #### Rubyのインストール
 
 ```bash
-# su elecoma
+# su - elecoma
 $ git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
 $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
