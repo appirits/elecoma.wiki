@@ -25,6 +25,17 @@ root ユーザーとしてマシンにログインした後、下記手順に従
 # yum -y install sqlite-devel
 ```
 
+### ファイアーウォールの設定
+
+HTTP、HTTPS、開発用ポートに対して外部からのアクセス許可を追加します。
+
+```bash
+# iptables -I INPUT -p tcp --dport http -j ACCEPT
+# iptables -I INPUT -p tcp --dport https -j ACCEPT
+# iptables -I INPUT -p tcp --dport 3000 -j ACCEPT
+# service iptables save
+```
+
 #### ユーザーの追加
 
 ```bash
