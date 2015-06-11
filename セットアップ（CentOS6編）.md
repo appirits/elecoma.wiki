@@ -70,6 +70,7 @@ $ git clone git://github.com/appirits/elecoma.git
 ```bash
 $ gem install bundler
 $ cd elecoma
+$ sed -re 's/#(.*therubyracer)/\1/' -i'' Gemfile
 $ bundle install --path vendor/bundle --without postgresql mysql
 ```
 
