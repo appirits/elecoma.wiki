@@ -104,4 +104,4 @@ $ bundle exec rails server -b 0.0.0.0
 最後にお使いのブラウザーで `http://<マシンのIPアドレス※>:3000/` にアクセスしてください。
 なお管理画面には `http://<マシンのIPアドレス※>:3000/admin` というURLからアクセスできます。
 
-（※マシンのIPアドレスは `/sbin/ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print }'` というコマンドで取得することができます）
+（※マシンのIPアドレスは `/sbin/ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print $1 }'` というコマンドで取得することができます）
