@@ -14,16 +14,21 @@
 
 ### ミドルウェアのセットアップ
 #### 各種開発ツールのインストール
-root ユーザーとしてマシンにログインした後、下記手順に従ってコマンドを入力してしてください。
+root ユーザーとしてマシンにログインした後、下記手順に従ってコマンドを入力してください。
 
 ```bash
 # yum -y groupinstall "Base" "Development tools"
+#
 # yum -y install zlib-devel
 # yum -y install openssl-devel
 # yum -y install ncurses-devel
 # yum -y install readline-devel
 # yum -y install libffi-devel
 # yum -y install sqlite-devel
+#
+# # Install Node.js (for the V8 JavaScript engine)
+# yum -y install epel-release
+# yum -y install nodejs
 ```
 
 ### ファイアーウォールの設定
@@ -71,7 +76,6 @@ $ git clone git://github.com/appirits/elecoma.git
 ```bash
 $ gem install bundler
 $ cd elecoma
-$ sed -re 's/#(.*therubyracer)/\1/' -i'' Gemfile
 $ bundle install --path vendor/bundle --without postgresql mysql
 ```
 
